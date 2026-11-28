@@ -8,7 +8,7 @@
   "updated": "2026-11-26",
   "order": 1,
   "competitor": "SmartZip",
-  "answer": "A SmartZip alternative is worth considering if you want to see exactly why a property ranks. HousingWire describes SmartZip as using predictive analytics to identify likely sellers in a farm area. Before They Sell scores parcels with published rules, shows every component and links each signal to its source record, in a deployment built for your team.",
+  "answer": "A SmartZip alternative is worth considering if you want to see exactly why a property ranks. HousingWire describes SmartZip as using predictive analytics to identify likely sellers in a target area. Before They Sell scores parcels with published rules, shows every component and links each signal to its source record, in a deployment built for your team.",
   "asOf": "Feb 2024 and June 2026 (HousingWire)",
   "sources": [
     {
@@ -70,7 +70,7 @@
       "q": "What is this SmartZip comparison based on?",
       "p": [
         "This comparison is based on what is published about SmartZip, which here comes from HousingWire.",
-        "Its 2024 review describes predicting which homeowners in your farm area will soon be ready to sell, a territory chosen by neighborhood or ZIP code, and marketing by email, online ads or direct mail. HousingWire’s June 2026 list again describes predictive analytics for identifying likely sellers."
+        "Its 2024 review describes predicting which homeowners in your target area will soon be ready to sell, a territory chosen by neighborhood or ZIP code, and marketing by email, online ads or direct mail. HousingWire’s June 2026 list again describes predictive analytics for identifying likely sellers."
       ]
     },
     "better": {

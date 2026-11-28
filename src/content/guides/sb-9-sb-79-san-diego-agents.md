@@ -183,4 +183,4 @@ Before relying on SB 9 and SB 79 for any parcel, verify the current text and the
 
 Keep a short checklist for each file: the date of the fact sheet or bulletin you relied on, the City layer you checked, the screenshot or export you saved and the professional you consulted. If more than a few months have passed, check again before acting.
 
-For agents who farm a territory, the practical gain is focus. Instead of reading every parcel, you read the candidates, remove the ones that fail and spend your time on the few where a real conversation about land value makes sense. See the [upzoning signal page](/signals/sb9-sb79-upzoning) for how the estimates are scored.
+For agents who work a territory, the practical gain is focus. Instead of reading every parcel, you read the candidates, remove the ones that fail and spend your time on the few where a real conversation about land value makes sense. See the [upzoning signal page](/signals/sb9-sb79-upzoning) for how the estimates are scored.

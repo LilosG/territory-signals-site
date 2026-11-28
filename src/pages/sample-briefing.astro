@@ -29,11 +29,11 @@ const contents = [
   { title: 'What changed', text: 'Only new or changed signals, so the team isn’t rereading last week.' },
   { title: 'Who moved up', text: 'The homes that crossed into Immediate or Priority, with the reason.' },
   { title: 'Drafts to approve', text: 'Letters, emails and call scripts waiting for an agent’s review.' },
-  { title: 'A newsletter paragraph', text: 'Market notes for your farm, with no owner details, ready to paste.' },
+  { title: 'A newsletter paragraph', text: 'Market notes for your territory, with no owner details, ready to paste.' },
 ];
 ---
 <BaseLayout meta={meta} schema={[service()]}>
-  <PageIntro meta={meta} eyebrow="Sample · invented addresses and records" answer="Every Monday, your team gets a briefing on what changed in your farm: new seller signals, the homes that moved up the list, drafts ready to approve and a paragraph for your newsletter. This is what one looks like, built from sample data." />
+  <PageIntro meta={meta} eyebrow="Sample · invented addresses and records" answer="Every Monday, your team gets a briefing on what changed in your territory: new seller signals, the homes that moved up the list, drafts ready to approve and a paragraph for your newsletter. This is what one looks like, built from sample data." />
 
   <section class="briefing-wrap">
     <div class="page-container">
@@ -94,7 +94,7 @@ const contents = [
     <p class="mt-10"><Button href={CTA.primary.href} location="body">{CTA.primary.label}</Button></p>
   </Section>
 
-  <CtaBand title="Get this territory briefing for your San Diego farm every Monday" text="We set up your planning areas, your agents and your playbooks, then the briefing arrives each week." secondary={false} />
+  <CtaBand title="Get this territory briefing for your San Diego territory every Monday" text="We set up your planning areas, your agents and your playbooks, then the briefing arrives each week." secondary={false} />
 </BaseLayout>
 
 <style>

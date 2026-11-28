@@ -21,7 +21,7 @@ export const PAGES = {
     headingVariants: ["briefing"],
     h1: "Sample weekly territory briefing for San Diego agents",
     title: "Sample Weekly Territory Briefing | Before They Sell",
-    description: "A sample weekly territory briefing for a San Diego farm: new seller signals, top leads, drafts ready to approve and a newsletter paragraph, using sample data.",
+    description: "A sample weekly territory briefing for San Diego: new seller signals, top leads, drafts ready to approve and a newsletter paragraph, using sample data.",
     updated: '2026-11-27',
   },
   "/how-it-works": {

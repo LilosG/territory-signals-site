@@ -45,7 +45,7 @@ const sourceNote = `Facts come from ${sources.map((x) => x.publisher.replace(/^S
 ---
 <StandardPage block meta={meta} answer={d.answer} eyebrow="Seller playbook" schema={[service()]}
   request="yes"
-  cta={{ title: `See the ${d.headingTerm} leads in your San Diego farm`, text: 'We walk through the records behind each playbook and which of them your territory has.' }}>
+  cta={{ title: `See the ${d.headingTerm} leads in your San Diego territory`, text: 'We walk through the records behind each playbook and which of them your territory has.' }}>
   <Fragment slot="intro">{d.mark && <p class="mt-4"><Badge tone="outline">{d.mark}</Badge></p>}</Fragment>
   <Fragment slot="aside"><RuleCard line={ruleLine} note={sourceNote} /></Fragment>
 
