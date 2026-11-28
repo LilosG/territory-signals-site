@@ -8,7 +8,7 @@
   "updated": "2026-11-26",
   "order": 4,
   "competitor": "Revaluate",
-  "answer": "A Revaluate alternative depends on where your opportunity sits. Revaluate scores the contacts already in your CRM for how likely they are to move. Before They Sell starts from parcels in the planning areas you choose, whether or not you know the owner, and scores them from public and owner records using rules you can read.",
+  "answer": "A Revaluate alternative depends on where your next listings will come from. Revaluate scores contacts already sitting in your CRM for likelihood of moving. Before They Sell starts from every residential parcel in your San Diego planning areas—surfacing off-market homeowners you have never met using public records and ATTOM owner data, backed by transparent scoring and one-click CRM handoff.",
   "asOf": "Nov 2026",
   "sources": [
     {
@@ -74,8 +74,8 @@
     "differ": {
       "q": "How is Before They Sell different from Revaluate?",
       "p": [
-        "Before They Sell starts from property in a territory, not from people already in your database.",
-        "It can surface parcels whose owners you have never met, and it explains each score through its records."
+        "Revaluate only scores people who are already in your database with an email address. Before They Sell monitors every residential parcel in your territory, surfacing likely sellers long before you have their contact info.",
+        "Every score breaks down into verifiable public records and owner facts, paired with visual 1-page dossiers, view-tracked share links, and one-click CRM push so both tools can even work side by side."
       ]
     },
     "publishes": {

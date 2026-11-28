@@ -13,7 +13,7 @@ const items = linkList('platform', surfaces);
 const rows = surfaces.map((s) => ({ label: s.data.crumb }));
 ---
 <StandardPage meta={PAGES['/platform']} eyebrow="Product surfaces" schema={[service()]}
-  answer="This territory intelligence platform gives a real estate team ranked parcels with explainable scores, a dossier for each one, drafted outreach that a person approves, weekly briefings, a territory map, an opportunity view, a backtest and share pages. Each deployment is configured to one client’s planning areas and team."
+  answer="Instead of handing your team a raw spreadsheet, Before They Sell brings every stage of off-market listing acquisition into one workspace: explainable 0–100 parcel scores, interactive maps, print-ready 1-page dossiers, historical backtesting, view-tracked share pages, Monday briefings, and human-approved outreach with one-click CRM push."
   request="To see these surfaces configured for your team,"
   cta={{ title: 'Tour the territory intelligence platform on your San Diego territory', text: 'We walk through each surface against the planning areas you work.' }}>
   <ListCard slot="aside" title="In every deployment" stats={[{ value: String(surfaces.length), label: 'Surfaces' }, { value: 'Weekly', label: 'Data run' }, { value: 'Human', label: 'Approval' }]} rows={rows} />
@@ -35,7 +35,7 @@ const rows = surfaces.map((s) => ({ label: s.data.crumb }));
   </Section>
 
   <QaGrid items={[
-    { q: 'How does a team move through the territory intelligence platform?', p: ['A team moves through the territory intelligence platform from list to evidence to action: open the ranked list, check a dossier and its source records, approve a draft where outreach makes sense and log what happened.'], links: [{ href: '/platform/seller-dossier', label: 'The seller dossier' }, { href: '/platform/outreach-co-pilot', label: 'Outreach co-pilot' }] },
-    { q: 'What ties the territory intelligence platform together?', p: ['One set of rules ties the territory intelligence platform together: records stay traceable, estimates stay labeled, sensitive records stay off lists and AI never sets a score.'], links: [{ href: '/how-it-works', label: 'How scoring works' }, { href: '/compliance', label: 'Compliance' }] },
+    { q: 'How does a team move through the territory intelligence platform?', p: ['Your team moves cleanly from signal to conversation: open the weekly ranked list, inspect the 1-page dossier and its public records, approve the tailored outreach draft, and push the lead straight to your CRM.'], links: [{ href: '/platform/seller-dossier', label: 'The seller dossier' }, { href: '/platform/outreach-co-pilot', label: 'Outreach co-pilot' }] },
+    { q: 'What ties the territory intelligence platform together?', p: ['Every screen runs on the same strict standards: every point traces to a stored record, upzoning estimates stay clearly labeled, sensitive notices stay private, and deterministic rules—never AI—set the score.'], links: [{ href: '/how-it-works', label: 'How scoring works' }, { href: '/compliance', label: 'Compliance' }] },
   ]} />
 </StandardPage>

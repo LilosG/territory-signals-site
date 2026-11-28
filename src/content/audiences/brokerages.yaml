@@ -9,7 +9,7 @@
   "order": 3,
   "label": "Brokerages",
   "summary": "A dedicated deployment with approval rules",
-  "answer": "Seller lead tools for brokerages have to respect licensing and supervision as much as lead generation. Before They Sell runs a separate deployment for your brokerage, blocks approval of any draft missing the agent’s name and DRE license number, keeps sensitive records off lists and share pages and keeps every signal traceable to its source record.",
+  "answer": "Brokerages need off-market listing intelligence that holds up under compliance review. Before They Sell deploys a dedicated, single-tenant environment for your territory—enforcing DRE license checks at the database level, keeping sensitive records off lists and share pages, and logging every approval and pipeline stage across your roster.",
   "recipes": [
     "pre-list-prep",
     "downsizer",
@@ -50,8 +50,8 @@
     "setup": {
       "q": "What is set up for brokerages?",
       "p": [
-        "Setup for brokerages includes territory, agent roster, license details, office address and approval rules.",
-        "MLS data is an optional add-on, scoped per client, that requires your broker’s signed back-office data agreement. The core runs without it."
+        "Brokerage deployments run on our Dedicated Territory Engine with isolated infrastructure, full agent rosters, DRE enforcement, and team-level approval controls.",
+        "MLS data is available as an optional broker-signed add-on; the core municipal and owner signal engine runs without it."
       ]
     },
     "fit": {

@@ -29,23 +29,23 @@ const faqs = await faqFor('compliance');
   <QaGrid items={[
     {
       q: 'Who has to approve outreach for compliant prospecting?',
-      p: ['A person on your team has to approve every draft, which is the base of compliant prospecting here. Drafts move from draft to awaiting approval to approved. Some recipes always require team approval. Edits keep the original text and record who changed it, and bulk approval checks each draft separately.'],
+      p: ['Every outreach draft requires human review before it can be approved. Sensitive playbooks always route through team approval, edits preserve the original text with a full audit trail, and bulk approval validates every draft individually.'],
     },
     {
       q: 'Does compliant prospecting allow automatic texts or calls?',
-      p: ['No automatic contact of any kind is part of compliant prospecting here. The system never sends, texts or dials a homeowner. It prepares letters, email drafts and call scripts; your team sends and calls, and remains responsible for consent, do-not-call and anti-spam rules.'],
+      p: ['The platform never sends automated emails, texts, or dialer blasts to homeowners. It prepares tailored letters, email drafts, and call scripts; your team approves what goes out and handles delivery through your own workflow or CRM.'],
     },
   ]} />
 
   <QaSection q="What is the license rule in compliant prospecting?" p={[
-    'The license rule in compliant prospecting here is that a draft cannot be approved without the agent’s name and DRE license number.',
+    'A draft cannot be approved until the agent’s name and 8-digit California DRE license number are present.',
     'The block is enforced by a database rule as well as on screen. Email drafts also need an office address.',
     'California regulation 10 CCR § 2773 requires the license identification number and the responsible broker’s name on first-point-of-contact solicitation materials. The approval block checks the agent’s name and license number; confirm that the broker’s name and anything else your office requires appear before you send.',
   ]}>
     <p><a class="link" href="https://law.cornell.edu/regulations/california/10-CCR-2773" rel="noopener">Read 10 CCR § 2773 (Cornell Legal Information Institute)</a></p>
   </QaSection>
 
-  <QaSection q="How does compliant prospecting treat sensitive records?" p={['Compliant prospecting treats records about money trouble, death and ownership transfer as sensitive and keeps them out of view by default.']} list={[
+  <QaSection q="How does compliant prospecting treat sensitive records?" p={['Records tied to financial distress, death, or inheritance are treated as sensitive and kept out of view by default.']} list={[
     'Tax default, default notices, ownership transfers and open code cases are not shown on lead cards or lists.',
     'They appear only in a labeled sensitive-records card inside the signed-in lead workspace.',
     'Recipes built on distress or inheritance need team approval.',
@@ -53,7 +53,7 @@ const faqs = await faqFor('compliance');
     'Share pages never contain them.',
   ]} />
 
-  <QaSection q="What does compliant prospecting keep out of homeowner letters?" p={['Homeowner text under compliant prospecting never mentions the record that prompted it. Automated tests reject sensitive words and internal labels.']} list={[
+  <QaSection q="What does compliant prospecting keep out of homeowner letters?" p={['Homeowner-facing drafts never reference the underlying public record that surfaced the property. Automated validators block sensitive wording and internal labels.']} list={[
     'Death, inheritance, probate or estate wording.',
     'Tax default, debt, delinquency, foreclosure, liens or mortgage trouble.',
     'Scores, signals, recipe names or estimate labels.',
@@ -63,11 +63,11 @@ const faqs = await faqFor('compliance');
   <QaGrid columns={3} items={[
     {
       q: 'What can a share page reveal and stay within compliant prospecting?',
-      p: ['A share page stays within compliant prospecting by carrying property facts only: neighborhood, lot size, zoning, estimated upzoning types and your agent’s contact details. It has no street address, owner, equity, sales history or sensitive record, and the link can be revoked.'],
+      p: ['Private share pages display property facts only—neighborhood, lot size, zoning, estimated upzoning eligibility, and agent contact details. They never expose street addresses, owner names, equity, sales history, or sensitive records, and any link can be revoked immediately.'],
     },
     {
       q: 'How little data does compliant prospecting need?',
-      p: ['Compliant prospecting needs less than many files contain, so extra personal data is dropped. Phone numbers, Social Security numbers and email addresses are not stored from owner data, rental host names and phone numbers are not kept, and code enforcement investigator details are never stored. Each client runs in a separate deployment.'],
+      p: ['We strip unnecessary personal data on ingest: phone numbers, SSNs, and email addresses are redacted from owner feeds, rental host contact details are dropped, and code enforcement investigator details are never stored.'],
     },
     {
       q: 'What stays your responsibility in compliant prospecting?',

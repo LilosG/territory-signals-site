@@ -14,7 +14,7 @@ const faqs = await faqFor('data-sources');
 const attom = sourceByKey('attom');
 ---
 <StandardPage meta={PAGES['/data-sources']} eyebrow="Every source, verdict and limit" schema={[faqPage(faqs)]}
-  answer="Before They Sell uses public records data for real estate prospecting from the City of San Diego, the County tax collector, SanGIS and SANDAG, plus ATTOM owner and recorder data. Each source carries a verdict and stated limits. Court probate, legal notices and obituaries are not scraped, and fire hazard zones are coming."
+  answer="National lead platforms ignore hyperlocal municipal data. Before They Sell combines City of San Diego permits, rental licenses, and code cases with County tax-default rolls, SanGIS/SANDAG parcel and zoning layers, and ATTOM owner and recorder history. Every source carries a clear verdict and stated limits—and we never scrape court probate, legal notices, or obituaries."
   request="To see which of these records cover the areas you work,"
   cta={{ title: 'Which public records cover your territory?', text: 'Name your planning areas and we walk through each source, its limits and how it matches to parcels.' }}>
 

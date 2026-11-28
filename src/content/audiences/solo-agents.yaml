@@ -8,8 +8,8 @@
   "updated": "2026-11-26",
   "order": 2,
   "label": "Solo agents",
-  "summary": "A short ranked list for one defined territory",
-  "answer": "Seller lead tools for solo agents need to save research time without adding another inbox. Before They Sell is built and run for you around the planning areas you work, giving a short ranked list, the records behind each score and drafts you review. It is a managed deployment, not a self-serve subscription, so weigh the scope first.",
+  "summary": "Territory Feed entry retainer for one defined territory",
+  "answer": "Solo agents need high-signal listing opportunities without spending ten hours a week sifting through spreadsheets or managing another inbox. Our Territory Feed retainer gives you a weekly ranked list for your San Diego planning areas, 1-page visual dossiers, and ready-to-approve drafts—with the option to upgrade to an exclusive Dedicated Build as you scale.",
   "recipes": [
     "pre-list-prep",
     "downsizer",
@@ -50,8 +50,8 @@
     "setup": {
       "q": "What is set up for solo agents?",
       "p": [
-        "Setup for solo agents is the same per-client deployment, scoped to one person.",
-        "Your planning areas, your name and DRE license number and your brokerage details are configured."
+        "Start with our Territory Feed entry retainer for fast onboarding into your San Diego planning areas, with your name, DRE license number, and brokerage details configured for compliant drafts.",
+        "When you are ready to lock out competitors completely, you can upgrade to a Dedicated Territory Engine for an isolated server and exclusive planning-area access."
       ]
     },
     "fit": {

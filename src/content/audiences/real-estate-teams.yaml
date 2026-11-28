@@ -9,7 +9,7 @@
   "order": 1,
   "label": "Real estate teams",
   "summary": "One territory, shared rules, assigned drafts",
-  "answer": "Seller lead tools for real estate teams should give everyone the same evidence and the same rules. Before They Sell puts your chosen planning areas into one ranked list with source records behind every score, assigns drafted outreach across agents, requires human approval and logs outcomes, so the team lead can see what was worked and what happened.",
+  "answer": "Top listing teams lose deals when public records, notes, and follow-up live in five different tools. Before They Sell unifies your San Diego planning areas into one workspace—ranking every residential parcel with verifiable evidence, generating 1-page visual dossiers, routing drafts through DRE approval, and pushing approved leads straight into your CRM.",
   "recipes": [
     "pre-list-prep",
     "downsizer",
@@ -51,8 +51,8 @@
     "setup": {
       "q": "What is set up for real estate teams?",
       "p": [
-        "Setup for real estate teams covers territory, people and approval rules.",
-        "You choose the planning areas, give agent names, roles and DRE license numbers, and decide which recipes need approval."
+        "Most established teams choose our Dedicated Territory Engine: an isolated deployment with exclusive planning-area lock so competitors cannot access the same signal engine.",
+        "We configure your planning areas, agent roster, DRE numbers, approval rules, and one-click CRM webhook handoff."
       ]
     },
     "fit": {

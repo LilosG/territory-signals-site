@@ -12,13 +12,13 @@ const rows = list.map((s) => {
 });
 ---
 <HubPage meta={PAGES['/signals']} eyebrow="Signal families" items={items} columns={4}
-  answer="The types of seller signals tracked here fall into eight families: building permits, short-term rental licenses, tax default, estimated SB 9 and SB 79 upzoning, code enforcement, ownership and tenure, recorder documents and fire hazard zones. Seven are live and fire zones are coming. Each page names its source, weight and limits."
+  answer="National lead platforms ignore hyperlocal municipal records. Before They Sell tracks eight distinct signal families across San Diego—building permits, short-term rental licenses, tax default, estimated SB 9 and SB 79 upzoning, code enforcement, ownership tenure, recorder documents, and upcoming fire hazard zones—with every source, weight, and limit published openly."
   request="To see which signals show up in your own areas,"
   cta={{ title: 'Which seller signal families matter in your San Diego territory?', text: 'We walk through each source against the planning areas you work.' }}
   index={{ q: 'What does each seller signal family cover?', p: ['Each seller signal family covers one kind of record or fact. Choose one to see why it can matter, how it is weighted and where it falls short.'] }}
   sections={[
-    { q: 'How should you weigh one seller signal against another?', p: ['Weigh one seller signal against another by its published weight, its age and how confidently it matched. No single record decides a score, and independent families that agree count for more than repeated records of one kind.'], links: [{ href: '/how-it-works', label: 'How the score is built' }] },
-    { q: 'What makes a seller signal trustworthy?', p: ['A seller signal is trustworthy when you can trace it: every one stores its source, source record ID, match method and confidence. Estimates are labeled as estimates, and records that cannot be matched to a parcel are left out.'], links: [{ href: '/data-sources', label: 'Every source and its limits' }] },
+    { q: 'How should you weigh one seller signal against another?', p: ['Every signal is weighed by its published base points, recency decay, and match confidence. No single record dictates a ranking—independent signal families that stack on the same parcel carry far more weight than repeated records of one type.'], links: [{ href: '/how-it-works', label: 'How the score is built' }] },
+    { q: 'What makes a seller signal trustworthy?', p: ['Trust starts with traceability. Every signal stores its source, record ID, match method, and confidence score—estimates stay clearly labeled, and unmatchable records are excluded.'], links: [{ href: '/data-sources', label: 'Every source and its limits' }] },
   ]}>
   <ListCard slot="aside" title="Seller signal families" stats={[{ value: String(list.length), label: 'Families' }, { value: String(live), label: 'Live' }, { value: String(list.length - live), label: 'Coming' }]} rows={rows} note="Highest published weight in each family." />
 </HubPage>

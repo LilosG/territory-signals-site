@@ -8,7 +8,7 @@
   "updated": "2026-11-26",
   "order": 3,
   "competitor": "PropStream",
-  "answer": "A PropStream alternative makes sense if your goal is working one territory deeply. PropStream describes itself as a nationwide real estate data provider with filters, lead lists and built-in outreach tools. Before They Sell is built per team around chosen planning areas, ranks parcels by published rules and keeps every draft behind human approval before your team sends it.",
+  "answer": "A PropStream alternative makes sense when you want finished territory intelligence instead of another raw database to filter every week. PropStream is a self-serve nationwide data provider with filters, lead lists, and built-in dialers. Before They Sell is built and managed around your San Diego planning areas—automating the weekly matching, signal stacking, visual 1-page dossiers, and human-approved outreach drafts.",
   "asOf": "Nov 2026",
   "sources": [
     {
@@ -74,8 +74,8 @@
     "differ": {
       "q": "How is Before They Sell different from PropStream?",
       "p": [
-        "Before They Sell is a configured service for one territory rather than a nationwide search tool.",
-        "It does the matching, scoring and weekly refresh for the areas you choose, and its outreach stops at drafts a person approves."
+        "PropStream hands you a nationwide database and leaves the weekly filtering, list-pulling, and outreach setup to you—using the same lists any competing agent can export.",
+        "Before They Sell does the heavy lifting for your chosen San Diego planning areas: matching municipal permits, STRO licenses, upzoning, and ATTOM deed records automatically every week, ranking parcels with published rules, and delivering interactive maps, 1-page presentation briefs, and compliant outreach drafts ready for approval."
       ]
     },
     "publishes": {

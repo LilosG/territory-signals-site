@@ -12,12 +12,12 @@ const waiting = list.filter((r) => r.data.mark && /fire|waiting/i.test(r.data.ma
 const rows = list.map((r) => ({ label: r.data.label, score: RECIPE_EXAMPLES[r.data.recipeKey]?.score }));
 ---
 <HubPage meta={PAGES['/recipes']} eyebrow="Named patterns" items={items}
-  answer="Seller lead playbooks are named patterns, each defined by a written rule over signals and owner facts. There are nine, from Downsizer to Stalled project. A parcel either meets a playbook or does not, and matching adds no points. Quiet inheritance and Financial pressure need team approval, and Insurance squeeze waits on fire data."
+  answer="Raw data does not tell an agent what to say. Seller lead playbooks translate stacked signals and owner facts into nine concrete listing angles—from Downsizer and Builder bait to Short-term rental exit and Stalled project. Every rule is written in plain English, sensitive playbooks require team approval, and Insurance squeeze activates once fire hazard data loads."
   request="To see which playbooks your territory would match,"
   cta={{ title: 'Which seller playbook would your team work first?', text: 'We walk through each rule against the planning areas you choose.' }}
   index={{ q: 'What does each seller playbook look for?', p: ['Each seller playbook looks for a specific combination of facts. The labels and short descriptions below are the product’s own.'] }}
   sections={[
-    { q: 'How is a playbook different from a score?', p: ['A playbook is different from a score because it answers what kind of situation a parcel is in, while the score answers how much recent evidence it carries. A parcel can match several playbooks; the one whose components add the most points leads.'], links: [{ href: '/how-it-works', label: 'How the score is built' }] },
+    { q: 'How is a playbook different from a score?', p: ['The score measures how much recent evidence a parcel carries; the playbook explains the homeowner’s likely situation and the best outreach angle. When a parcel matches multiple playbooks, the one with the strongest contributing points leads.'], links: [{ href: '/how-it-works', label: 'How the score is built' }] },
     { q: 'Which playbooks need extra care?', p: ['Any playbook built on distress or inheritance records needs extra care. Those records never appear on lead lists or share pages, outreach needs team approval and homeowner text never mentions them.'], links: [{ href: '/compliance', label: 'How sensitive records are handled' }] },
   ]}>
   <ListCard slot="aside" title="Seller playbooks" stats={[{ value: String(list.length), label: 'Playbooks' }, { value: String(approval), label: 'Need approval' }, { value: String(waiting), label: 'Waiting on data' }]} rows={rows} note="Example scores on invented parcels, computed with the real formula." />

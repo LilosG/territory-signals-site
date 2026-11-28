@@ -8,7 +8,7 @@
   "updated": "2026-11-26",
   "order": 1,
   "competitor": "SmartZip",
-  "answer": "A SmartZip alternative is worth considering if you want to see exactly why a property ranks. HousingWire describes SmartZip as using predictive analytics to identify likely sellers in a target area. Before They Sell scores parcels with published rules, shows every component and links each signal to its source record, in a deployment built for your team.",
+  "answer": "A SmartZip alternative is worth considering when you want verifiable local evidence instead of a black-box score. HousingWire describes SmartZip as using predictive analytics to identify likely sellers in a target area. Before They Sell scores San Diego parcels from public municipal records and ATTOM owner data using published rules, delivers visual 1-page dossiers, and offers an exclusive planning-area lock on Dedicated builds.",
   "asOf": "Feb 2024 and June 2026 (HousingWire)",
   "sources": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "dimension": "How is territory chosen?",
-      "us": "The City planning areas your team chooses",
+      "us": "Official City of San Diego planning areas—clean neighborhood boundaries instead of blended ZIP codes",
       "them": "The customer chooses a territory by neighborhood or ZIP code",
       "source": "hw"
     },
@@ -51,7 +51,7 @@
     },
     {
       "dimension": "Is territory exclusivity described?",
-      "us": "Each client has a separate deployment; no exclusivity claim is made here",
+      "us": "Capped access on Territory Feed, or 100% exclusive planning-area lock on Dedicated Territory Engine",
       "them": "HousingWire lists exclusivity as “No”",
       "source": "hw"
     }
@@ -62,8 +62,8 @@
     "differ": {
       "q": "How is Before They Sell different from SmartZip?",
       "p": [
-        "Before They Sell is different mainly in showing its rules and records.",
-        "Each weight, half-life and stacking rule is published to the team, and each signal links to a source record. It is built and run per client rather than bought as a package."
+        "Before They Sell replaces opaque predictions with verifiable San Diego records and transparent math.",
+        "Every weight, recency decay curve, and signal-stacking rule is published to your team, and every signal links directly to its public record. Instead of a generic national package, you get hyperlocal municipal triggers (permits, STRO license changes, upzoning, tax rolls), visual 1-page parcel dossiers, historical backtesting, and the option to lock your planning areas exclusively."
       ]
     },
     "publishes": {

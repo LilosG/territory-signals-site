@@ -8,7 +8,7 @@
   "updated": "2026-11-26",
   "order": 2,
   "competitor": "Offrs",
-  "answer": "An Offrs alternative matters if you need to explain a ranking. Offrs offers predictive analytics and lead generation for reaching likely sellers, scoring properties with a proprietary algorithm it does not describe publicly. Before They Sell scores with published rules, shows every component of each score and links each signal to its public record or named data source.",
+  "answer": "An Offrs alternative matters if you want to know why a homeowner is ranked before you reach out. Offrs offers predictive analytics and lead generation powered by a proprietary algorithm it does not describe publicly. Before They Sell scores San Diego parcels using published rules over City permits, rental licenses, tax rolls, and ATTOM owner records—showing every point, linking every source, and generating visual 1-page dossiers.",
   "asOf": "Nov 2026",
   "sources": [
     {
@@ -50,8 +50,8 @@
     "differ": {
       "q": "How is Before They Sell different from Offrs?",
       "p": [
-        "Before They Sell scores with published rules and shows every component.",
-        "Each signal on a parcel links to its public record or names its data source, so an agent can check why a property ranks."
+        "Before They Sell trades black-box portal scores for concrete, verifiable public events in San Diego.",
+        "Every signal on a parcel—whether a fresh remodel permit, a removed short-term rental license, or an upzoning screen—links back to its source record. Your team gets a print-ready 1-page dossier, historical backtesting on past sales, and drafted outreach that an agent approves before anything goes out."
       ]
     },
     "publishes": {
