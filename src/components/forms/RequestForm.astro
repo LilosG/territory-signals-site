@@ -24,7 +24,7 @@ const text = (['name', 'email', 'company', 'market'] as const).map((id) => ({ id
       <p class="field-error" id={`${f.id}-error`} hidden></p>
     </div>
   ))}
-  <div>
+  <div class="field-teamSize">
     <label class="field-label" for="teamSize">{FIELDS.teamSize.label}</label>
     <select class="field" id="teamSize" name="teamSize" required data-error={FIELDS.teamSize.error}>
       <option value="">Choose one</option>
@@ -44,7 +44,7 @@ const text = (['name', 'email', 'company', 'market'] as const).map((id) => ({ id
   </div>
 
   <div data-turnstile></div>
-  <p class="text-sm text-ink-muted">We use these details to reply to you. See the <a class="link" href="/privacy">privacy policy</a>.</p>
+  <p class="text-sm text-ink-muted">We reply within one business day with a walkthrough of your planning areas. See our <a class="link" href="/privacy">privacy policy</a>.</p>
   <div><Button type="submit" location="request-form">{CTA.primary.label}</Button></div>
 </form>
 <style is:global>
@@ -56,7 +56,7 @@ const text = (['name', 'email', 'company', 'market'] as const).map((id) => ({ id
   .field-error::before { content: 'Error: '; }
   .error-summary a { @apply inline-flex min-h-tap items-center underline underline-offset-4; }
   .request-compact { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; }
-  .request-compact > :not(.field-name):not(.field-email) { grid-column: 1 / -1; }
+  .request-compact > :not(.field-name):not(.field-email):not(.field-company):not(.field-teamSize) { grid-column: 1 / -1; }
   .hp-field { position: absolute; left: -100vw; width: 1px; height: 1px; overflow: hidden; }
 </style>
 <script>

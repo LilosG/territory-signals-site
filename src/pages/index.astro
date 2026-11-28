@@ -30,9 +30,9 @@ const steps = [
   { n: '04', title: 'Reach sellers with approved drafts', text: 'Letters, emails and call scripts are drafted from the facts. An agent approves each one, and your team sends it.', approved: true },
 ];
 const platform = [
-  { title: 'Every lead explains itself', text: 'The dossier shows the score, each point behind it and the public record each fact came from.' },
-  { title: 'Drafts your agents approve', text: 'Letter, email and call script, written from the facts. Nothing goes out without an agent’s name and DRE number.' },
-  { title: 'A Monday briefing for the team', text: 'What changed in your farm this week, ready to drop into your newsletter.' },
+  { title: 'Visual dossiers & interactive maps', text: 'Every high-scoring parcel gets an aerial map, zoning overlays, score math and a print-ready 1-page presentation brief—not a raw spreadsheet.' },
+  { title: 'Drafts, share links & CRM handoff', text: 'Tailored letters, emails and call scripts wait for agent approval, with private share links that track homeowner views and one-click CRM push.' },
+  { title: 'Historical backtesting & Monday briefings', text: 'Verify how many past sales in your farm showed public signals weeks before closing, and start every Monday with a territory briefing.' },
 ];
 const rules: { icon: 'shield' | 'user' | 'phone-off' | 'eye-off'; title: string; text: string }[] = [
   { icon: 'shield', title: 'DRE number required', text: 'A draft can’t be approved until the agent’s name and DRE license number are on it.' },
@@ -41,10 +41,11 @@ const rules: { icon: 'shield' | 'user' | 'phone-off' | 'eye-off'; title: string;
   { icon: 'eye-off', title: 'Sensitive records stay private', text: 'Tax default and inheritance records never appear on lists, cards or homeowner letters.' },
 ];
 const compare = [
-  ['Why a home is on it', 'A score, rarely explained', 'Every point traced to a public record'],
-  ['Data', 'National data, the same everywhere', 'San Diego permits, STR licenses and tax rolls'],
-  ['Follow-up', 'Up to you', 'Drafted letters, emails and call scripts'],
-  ['Setup', 'Self-serve sign-up', 'Built and run for your team, in your territory'],
+  ['Why a home is on it', 'A black-box score, rarely explained', 'Every point traced to a public record + historical backtest'],
+  ['Data', 'National lists every agent can buy', 'San Diego permits, STR licenses, zoning, tax rolls & ATTOM deeds'],
+  ['Presentation', 'Raw CSV spreadsheets', 'Interactive parcel maps, aerials & print-ready 1-page dossiers'],
+  ['Workflow', 'Manual copy-paste or risky auto-blasts', 'Approved drafts, view-tracked share links & one-click CRM push'],
+  ['Deployment', 'Shared self-serve software', 'Managed Territory Feed or dedicated single-tenant build per team'],
 ];
 ---
 <BaseLayout meta={meta} schema={[service(), faqPage(faqs)]}>
@@ -53,7 +54,7 @@ const compare = [
     <Container class="text-center">
       <p class="hero-pill mono"><span aria-hidden="true"></span>Seller intelligence for San Diego real estate teams</p>
       <h1 class="mx-auto mt-7 max-w-[61rem] text-hero">{meta.h1}</h1>
-      <p class="lede mx-auto mt-6 max-w-[45rem] text-[1.1875rem]" data-answer>Before They Sell turns City permits, rental license changes, tax-roll notices and owner records into one ranked seller list for your San Diego farm, with the evidence behind every score and outreach drafts your own team approves before anything is sent.</p>
+      <p class="lede mx-auto mt-6 max-w-[45rem] text-[1.1875rem]" data-answer>Before They Sell combines San Diego building permits, rental license changes, tax-roll notices, and full owner records into one ranked seller list for your farm. Every score traces back to public evidence, paired with outreach drafts your team approves before anything goes out.</p>
       <div class="mt-9 flex flex-wrap justify-center gap-3">
         <Button href={CTA.primary.href} location="hero">{CTA.primary.label}</Button>
         <Button href={CTA.secondary.href} variant="secondary" location="hero">{CTA.secondary.label}</Button>
@@ -144,7 +145,7 @@ const compare = [
           <div class="border-t border-line pt-3.5"><dt class="text-sm text-ink-muted">Coverage</dt><dd class="mt-1.5 text-[17px] font-semibold">City of San Diego planning areas</dd></div>
           <div class="border-t border-line pt-3.5"><dt class="text-sm text-ink-muted">Refresh</dt><dd class="mt-1.5 text-[17px] font-semibold">Every Monday morning</dd></div>
         </dl>
-        <p class="mt-6"><a class="arrow-link" href="/markets/san-diego">San Diego coverage →</a></p>
+        <p class="mt-6 flex flex-wrap gap-x-6 gap-y-2"><a class="arrow-link" href="/markets/san-diego">San Diego coverage →</a><a class="arrow-link" href="/how-we-build">Deployment &amp; exclusivity tiers →</a></p>
       </div>
       <div class="min-w-0 lg:col-span-6 lg:col-start-7"><TerritoryMap /></div>
     </div>
